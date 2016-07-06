@@ -1,10 +1,10 @@
-h1. Introduction
+# Introduction
 
 Repit is the name of a community chalet in the Swiss alps. http://www.repit.ch is the website used by members of this community to book the chalet and share information.
 
 The code of this application is published here. It is architected in such a way that most functionality may be reused if you want to build a similar website. I can show you how, and provide you help if you want to ga along that path. It is however not a professional framework, so just don't build a nuclear power plant with it...
 
-h1. Technical Overview
+# Technical Overview
 
 The drivers of this project were really to have fun with new technologies. 
 * The client is in AJAX. The amount of information to load being small, I decided to cache all information on the client, and to fetch the delta through regular polling. 
